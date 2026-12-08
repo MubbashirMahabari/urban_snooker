@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Completed_Frame_Session_Requires_Frames</fullName>
+    <active>true</active>
+    <errorConditionFormula>
+        AND(
+            ISPICKVAL(Session_Status__c, "Completed"),
+            ISPICKVAL(Session_Type__c, "Frame"),
+            Total_Frames__c &lt;= 0
+        )
+    </errorConditionFormula>
+    <errorMessage>A completed frame-based session must contain at least one frame.</errorMessage>
+</ValidationRule>

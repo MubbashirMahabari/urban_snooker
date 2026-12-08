@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Player__c</fullName>
+    <label>Player</label>
+    <referenceTo>Player__c</referenceTo>
+    <relationshipLabel>Session Participations</relationshipLabel>
+    <relationshipName>Session_Participations</relationshipName>
+    <type>MasterDetail</type>
+</CustomField>
