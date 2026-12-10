@@ -9,5 +9,19 @@
     "xml.preferences.showSchemaDocumentationType": "none",
     "xml.validation.enabled": false,
     "xml.format.enabled": true,
+    "editor.formatOnSave": true,
+    "[apex]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": true
+  },
+  "[xml]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
